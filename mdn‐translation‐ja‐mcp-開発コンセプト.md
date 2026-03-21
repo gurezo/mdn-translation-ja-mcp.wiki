@@ -60,7 +60,7 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 ### /mdn-trans-replace-glossary
 
 - 上記コマンドを入力し、Enter
-- 翻訳ファイル内にある `{{glossary("compile")}}` を置き換える
+- 翻訳ファイル内にある `{{glossary("hoge")}}` を置き換える
 
 ```diff
 -  {{glossary("compile")}}
