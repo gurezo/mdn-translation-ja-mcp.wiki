@@ -6,10 +6,12 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 翻訳作業の`アシスト`が、主な目的です。
 
+
 ## 使用前提条件
 
 - Cursor を使用します
 - Cursor の mcp.json 想定です。
+- 本リポジトリの mcp サーバーをローカル起動する
 
 ## 環境前提条件
 
@@ -17,6 +19,7 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 - https://github.com/mdn/content
 - https://github.com/mdn/translated-content
+- https://github.com/gurezo/mdn-translation-ja-mcp
 
 ### クローンされたリポジトリ（content, translated-content）が同じ階層にいる事
 
@@ -86,3 +89,4 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
   - [L10N ガイドライン](https://github.com/mozilla-japan/translation/wiki/L10N-Guideline)
   - [Mozilla 用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
   - [日本語の文体](https://docs.google.com/spreadsheets/d/1y-hC-xMXawCgcYZwJDnvuSlAOTgMRLLyqXurpYkJbYE/edit#gid=0)
+- ローカル PC 内のローカル mcp サーバーで、運用が安定したら、Web に公開するかどうか
