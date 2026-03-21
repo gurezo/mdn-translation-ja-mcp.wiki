@@ -11,7 +11,7 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 - Cursor を使用します
 - Cursor の mcp.json 想定です。
-- 本リポジトリの mcp サーバーをローカル起動する
+- **本リポジトリの mcp サーバーをローカル起動する**
 
 ## 環境前提条件
 
