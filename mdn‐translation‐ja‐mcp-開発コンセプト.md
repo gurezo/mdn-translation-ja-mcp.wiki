@@ -77,7 +77,7 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
   - [Mozilla 用語集](https://github.com/mozilla-japan/translation/wiki/Mozilla-L10N-Glossary)
   - [日本語の文体](https://docs.google.com/spreadsheets/d/1y-hC-xMXawCgcYZwJDnvuSlAOTgMRLLyqXurpYkJbYE/edit#gid=0)
 
-上記リンクを参照して、翻訳ファイルで、おかしい所をリストアップする
+上記リンクを参照して、翻訳ファイル中で、翻訳がおかしい所をリストアップする
 
 ## 保留事項
 
