@@ -6,21 +6,19 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 翻訳作業の`アシスト`が、主な目的です。
 
-## 前提条件
-
-### 使用前提条件
+## 使用前提条件
 
 - Cursor を使用します
 - Cursor の mcp.json 想定です。
 
-### 環境前提条件
+## 環境前提条件
 
-#### 以下のリポジトリが、フォーク・クローンされていること
+### 以下のリポジトリが、フォーク・クローンされていること
 
 - https://github.com/mdn/content
 - https://github.com/mdn/translated-content
 
-#### クローンされたリポジトリ（content, translated-content）が同じ階層にいる事
+### クローンされたリポジトリ（content, translated-content）が同じ階層にいる事
 
 ```sh
 .
