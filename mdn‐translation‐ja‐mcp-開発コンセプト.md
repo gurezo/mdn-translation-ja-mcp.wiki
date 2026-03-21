@@ -82,6 +82,11 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 上記リンクを参照して、翻訳ファイル中で、翻訳がおかしい所をリストアップする
 
+## 考慮事項
+
+- [mdn/mcp](https://github.com/mdn/mcp) を発見
+- 上記リポジトリの活用方法を調査する
+
 ## 保留事項
 
 - 下記ガイドラインを Agent SKILL 化するかどうか
