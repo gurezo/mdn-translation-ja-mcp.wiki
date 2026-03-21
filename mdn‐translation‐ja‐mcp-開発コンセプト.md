@@ -32,8 +32,9 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 ## アシスト機能
 
-### /mdn-trans-stasrt
+### /mdn-trans-start
 
+- フォーク・クローンした translated-content を Cursor で、開く
 - 上記コマンドを入力し、翻訳対象の URL を貼り付けて、Enter
 - 下記作業を実施する
   - URL を元に content 配下の翻訳対象をコピー
