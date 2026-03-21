@@ -1,8 +1,10 @@
-# https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバー
+# 目的
+
+https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバー
 
 ## 機能要件
 
-翻訳作業のアシストが主な目的です。
+翻訳作業の`アシスト`が、主な目的です。
 
 ## 前提条件
 
