@@ -26,7 +26,8 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 ```sh
 .
 ├── content
-└── translated-content
+├── translated-content
+└── mdn-translation-ja-mcp
 ```
 
 ## アシスト機能
