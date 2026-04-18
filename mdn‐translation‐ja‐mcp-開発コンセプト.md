@@ -32,31 +32,51 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 ## アシスト機能
 
+- https://developer.mozilla.org/en-US/docs/Glossary/Symbol で、実行例を記載
+
 ### /mdn-trans-start
 
 - フォーク・クローンした translated-content を Cursor で、開く
-- 上記コマンドを入力し、翻訳対象の URL を貼り付けて、Enter
+
+#### 操作・処理フロー  
+- cursor のエージェントに下記コマンドを入力
+
+  ```
+  /mdn-trans-start https://developer.mozilla.org/en-US/docs/Glossary/Symbol 
+  ```
+
+- 翻訳対象の URL から /en-US/ 以降のパスを取得
+  - docs/Glossary/Symbol 
+  - content 配下の翻訳対象のパスを作成
+    - content/files/en-us/docs/glossary/symbol/index.md
 - 下記作業を実施する
-  - URL を元に content 配下の翻訳対象をコピー
-  - translated-content/files/ja 配下にコピーしたものを貼り付け
+  - content/files/en-us/docs/glossary/symbol/index.md をコピー
+  - translated-content/files/ja/ 配下にコピーしたものを貼り付け
 
 ### /mdn-trans-commit-get
 
-- 上記コマンドを入力し、翻訳対象の URL を貼り付けて、Enter
 - content 配下の翻訳対象のコミットハッシュを取得
+
+#### 操作・処理フロー  
+- cursor のエージェントに下記コマンドを入力
+
+  ```
+  /mdn-trans-commit-get https://developer.mozilla.org/en-US/docs/Glossary/Symbol 
+  ```
+
+- https://github.com/mdn/content/blob/main/files/en-us/glossary/symbol/index.md の最新コミットハッシュを取得
 - 翻訳対象の slug 以降を書き換え
-  - `memo: 翻訳ファイルの相対パスは必要？`
 
 ```diff
-  ---
-- title: Just-In-Time Compilation (JIT)
-+ title: 実行時コンパイル (JIT)
-  slug: Glossary/Just_In_Time_Compilation
+---
+- title: Symbol
++ title: シンボル
+slug: Glossary/Symbol
 - page-type: glossary-definition
 - sidebar: glossarysidebar
 + l10n:
 +   sourceCommit: 2547f622337d6cbf8c3794776b17ed377d6aad57
-  ---
+---
 ```
 
 ### /mdn-trans-replace-glossary
