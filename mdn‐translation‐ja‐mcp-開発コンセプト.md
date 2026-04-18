@@ -70,14 +70,14 @@ url: https://developer.mozilla.org/en-US/docs/Glossary/Symbol
 - 翻訳対象の slug 以降を書き換え
 
 ```diff
----
-title: Symbol
-slug: Glossary/Symbol
+  ---
+  title: Symbol
+  slug: Glossary/Symbol
 - page-type: glossary-definition
 - sidebar: glossarysidebar
 + l10n:
 +   sourceCommit: 2547f622337d6cbf8c3794776b17ed377d6aad57
----
+  ---
 ```
 
 ### `mdn_trans_replace_glossary`
