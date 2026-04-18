@@ -82,7 +82,8 @@ slug: Glossary/Symbol
 ### /mdn-trans-replace-glossary
 
 - 上記コマンドを入力し、Enter
-- 翻訳ファイル内にある `{{glossary("hoge")}}` を置き換える
+- translated-content/files/ja 配下のファイル内にある `{{glossary("hoge")}}` を検索
+- 現在翻訳中で開いているファイルの `{{glossary("hoge")}}` を置き換える
 
 ```diff
 -  {{glossary("compile")}}
