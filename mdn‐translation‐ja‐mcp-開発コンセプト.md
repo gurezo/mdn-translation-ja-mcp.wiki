@@ -34,16 +34,17 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
 
 - https://developer.mozilla.org/en-US/docs/Glossary/Symbol で、実行例を記載
 
-### /mdn-trans-start
+### `mdn_trans_start`
 
 - フォーク・クローンした translated-content を Cursor で、開く
 
 #### 操作・処理フロー  
 - cursor のエージェントに下記コマンドを入力
 
-  ```
-  /mdn-trans-start https://developer.mozilla.org/en-US/docs/Glossary/Symbol 
-  ```
+```text
+mdn_trans_start で翻訳用ファイルを用意して。
+url: https://developer.mozilla.org/en-US/docs/Glossary/Symbol
+```
 
 - 翻訳対象の URL から /en-US/ 以降のパスを取得
   - docs/Glossary/Symbol 
@@ -53,24 +54,24 @@ https://developer.mozilla.org/ja/ 翻訳作業アシスト用の MCP サーバ�
   - content/files/en-us/docs/glossary/symbol/index.md をコピー
   - translated-content/files/ja/ 配下にコピーしたものを貼り付け
 
-### /mdn-trans-commit-get
+### `mdn_trans_commit_get`
 
 - content 配下の翻訳対象のコミットハッシュを取得
 
 #### 操作・処理フロー  
 - cursor のエージェントに下記コマンドを入力
 
-  ```
-  /mdn-trans-commit-get https://developer.mozilla.org/en-US/docs/Glossary/Symbol 
-  ```
+```text
+mdn_trans_commit_get を実行して。
+url: https://developer.mozilla.org/en-US/docs/Glossary/Symbol
+```
 
 - https://github.com/mdn/content/blob/main/files/en-us/glossary/symbol/index.md の最新コミットハッシュを取得
 - 翻訳対象の slug 以降を書き換え
 
 ```diff
 ---
-- title: Symbol
-+ title: シンボル
+  title: Symbol
 slug: Glossary/Symbol
 - page-type: glossary-definition
 - sidebar: glossarysidebar
@@ -79,9 +80,15 @@ slug: Glossary/Symbol
 ---
 ```
 
-### /mdn-trans-replace-glossary
+### `mdn_trans_replace_glossary`
 
-- 上記コマンドを入力し、Enter
+- cursor のエージェントに下記コマンドを入力
+
+```text
+mdn_trans_replace_glossary を実行して。
+jaFile: files/ja/glossary/symbol/index.md
+```
+
 - translated-content/files/ja 配下のファイル内にある `{{glossary("hoge")}}` を検索
 - 現在翻訳中で開いているファイルの `{{glossary("hoge")}}` を置き換える
 
@@ -90,7 +97,14 @@ slug: Glossary/Symbol
 +  {{glossary("compile", "Compile (コンパイル)")}}
 ```
 
-### /mdn-trans-review
+### `mdn_trans_review`
+
+- cursor のエージェントに下記コマンドを入力
+
+```text
+mdn_trans_review を実行して。レビュー結果だけ報告し、files/ja/glossary/symbol/index.md は編集・保存しないで。
+jaFile: files/ja/glossary/symbol/index.md
+```
 
 - 上記コマンドを入力し、Enter
 - 翻訳ファイルをレビュー
