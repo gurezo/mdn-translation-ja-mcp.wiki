@@ -71,7 +71,7 @@ url: https://developer.mozilla.org/en-US/docs/Glossary/Symbol
 
 ```diff
 ---
-  title: Symbol
+title: Symbol
 slug: Glossary/Symbol
 - page-type: glossary-definition
 - sidebar: glossarysidebar
